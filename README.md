@@ -9,6 +9,8 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-30 | <img src="https://github.com/moonsunkim.png?size=24" width="24" height="24" alt="moonsunkim" /> [moonsunkim](https://github.com/moonsunkim) ([#573](https://github.com/OpenGithubs/weekly/pull/573)) | 面向AI编程代理的3D游戏引擎 | [Reify](https://github.com/reify-engine/reify) ✨ | 纯C++23确定性3D游戏引擎，提供CLI与MCP工具，专为AI编程代理打造。 |
+| 2026-12-30 | <img src="https://github.com/Yudaotor.png?size=24" width="24" height="24" alt="Yudaotor" /> [Yudaotor](https://github.com/Yudaotor) ([#568](https://github.com/OpenGithubs/weekly/pull/568)) | Mac桌面歌词支持30款播放器 | [Lyrimuse](https://github.com/Yudaotor/lyrimuse) 👍 | Mac桌面歌词软件，支持QQ音乐、网易云音乐、Spotify等30款播放器。 |
 | 2026-12-30 | <img src="https://github.com/pascalandr.png?size=24" width="24" height="24" alt="pascalandr" /> [pascalandr](https://github.com/pascalandr) ([#565](https://github.com/OpenGithubs/weekly/pull/565)) | Rust原生多代理工作区 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) 👍 | 基于Rust与Rune的OpenCode V2多代理工作区，支持Git worktree隔离与手机远程审批。 |
 | 2026-12-29 | <img src="https://github.com/gnawbit.png?size=24" width="24" height="24" alt="gnawbit" /> [gnawbit](https://github.com/gnawbit) ([#559](https://github.com/OpenGithubs/weekly/pull/559)) | 网页改版后重拍README动图 | [TabRetake](https://github.com/gnawbit/tabretake) 👍 | 把网页操作存成可编辑的JSON步骤，改版后重跑录下新版界面，本地导出README动图。 |
 | 2026-12-29 | <img src="https://github.com/stepn1k.png?size=24" width="24" height="24" alt="stepn1k" /> [stepn1k](https://github.com/stepn1k) ([#555](https://github.com/OpenGithubs/weekly/pull/555)) | 菜单栏图标收进水豚面板 | [CapyBar](https://github.com/stepn1k/CapyBar) 👍 | macOS 27 菜单栏管理工具，把不常用图标收进水豚面板，给被刘海挡住的图标腾位置。 |
